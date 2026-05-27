@@ -1,0 +1,12 @@
+lỗi phí vận chuyển ở chỗ là 1 kg = 50000, 1,1kg =60000
+tức là khi cân nặng vượt qua 1kg là phải làm tròn lên
+nhưng code trong đề bài đang làm như bị giảm xuống trong code dùng Math.floor
+cần sửa thành Math.ceil
+
+lỗi tính phí khoảng cách
+10km = 0
+về điều kiện biên thì ko có cú pháp lỗi
+nhưng về nghiệp vụ sai ở chỗ
+khoảng cách từ 49km -> 50km nhưng phí lại giảm
+do code dùng distanceFee = distanceKm * rate
+nó áp dụng cho toàn bộ quãng đường
